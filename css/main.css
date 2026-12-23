@@ -3,7 +3,6 @@ body {
   max-width: 1140px; 
   margin:0 auto;
   padding-left: 3em;
-
 }
 
 .page-summary-hr {
@@ -45,7 +44,7 @@ figure {
 } 
 
 .nav-link {
-  font-size: 1.25em;
+  /*font-size: 1.25em;*/
 }
 
 .nav-image {
@@ -63,16 +62,15 @@ figure {
 }
 
 h1, h2, h3 {
-  color: #40798c;
+  color: #1B2021;
 }
 
-
 a, .nav-link {
-  color: #70A9A1;
+  color: #6E8894;
 }
 
 a:hover, .nav-link:hover {
-  color: #40798c;
+  color: #1B2021;
 }
 
 .footer {
