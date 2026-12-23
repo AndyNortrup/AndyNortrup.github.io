@@ -1,6 +1,6 @@
 ---
 title: LLMs and the scoring of games
-date: "2026-12-22T00:00:00Z"
+date: "2026-12-23T22:32:13Z"
 categories:
 tags:
   - Technology 

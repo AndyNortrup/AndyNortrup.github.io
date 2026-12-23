@@ -14,7 +14,7 @@ body {
   display: grid;
   grid-template-columns: 1.5fr 6fr;
   padding-left: 1em;
-  padding-right: 2em;
+  padding-right: 1em;
 }
 
 .fig_container {
@@ -100,15 +100,15 @@ a:hover, .nav-link:hover {
 }
 
 @media only screen and (max-width: 980px) {
-
-
   body {
-    font-size: x-large;
+    padding-left: 1em;
+    padding-right: 1em;
+    /*font-size: x-large;*/
     .container {
       display: grid;
-      grid-template-columns: 6fr;
-      padding-left: 0em;
-      padding-right: 3em;
+      grid-template-columns: auto;
+      padding-left: 1em;
+      padding-right: 1em;
     }
   }
 
@@ -129,7 +129,7 @@ a:hover, .nav-link:hover {
     list-style: none;
 
     & > li {
-      margin-right: 15px; /* Adds spacing between items */
+      margin-right: 15px; 
       padding: 10px;
     }
   } 
