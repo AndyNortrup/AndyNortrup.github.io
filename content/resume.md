@@ -3,11 +3,17 @@ layout: page
 title: Resume
 permalink: /resume/
 ---
-### Director Product Management - Cribl
+### Principal Product Manager - Cribl
 
 November 2023 - Present
 
-* Lead a Product Management team for Cribl Stream with three product managers responsible for the foundational product for Cribl Stream.
+* Interim Product Management Lead for a team of four Platform PMs owning IAM, Billing, Insights, Core Platform, and Platform UX.
+* Led Cribl.Cloud Government from zero to FedRAMP Moderate attestation, $7.8M pipeline, $2.7M first-year revenue. Delivered ahead of schedule coordinating up to 85% of engineering at peak.
+* Delivered Cloud platform supporting 205% growth in credit consumption. Shipped six global regions, Private Link self-service, and AWS SDK v3 cross-org upgrade.
+* Created Cribl's first per-product Cloud COGS model, giving Finance their first view into cloud margins and directly enabling pricing decisions.
+* Drove Enterprise Global architecture from design to delivery a dramatic step forward in Cribl's security and durability for large enterprise customers filling feature requests for more than 100 customers and $70M in ARR.
+* Bootstrapped Platform UX team from zero to shipping the Capra Component Library 1.0 and making significant improvements in Cribl's accessibility posture.
+* As Stream PM Director, managed 3 PMs delivering significant 27 features, including Netflow/IPFIX and PIV/CAC auth, 230% YoY ingest growth; Netflow/IPFIX helped close two of the largest deals in company history.
 
 ### Director Product Management - Tanium
 
