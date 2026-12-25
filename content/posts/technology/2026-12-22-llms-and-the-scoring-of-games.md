@@ -17,7 +17,7 @@ cover:
   hidden: true
 ---
 
-I've been reading [The Score](https://bookshop.org/a/8319/9780593655672) by C. Thai Nguyen, and it talks a lot about the nature of games and play and scoring systems. He has two key concepts of Striving Play and Achievement Play. 
+I've been reading [The Score](https://bookshop.org/a/8319/9780593655672) by C. Thi Nguyen, and it talks a lot about the nature of games and play and scoring systems. He has two key concepts of Striving Play and Achievement Play. 
 
 > "In striving play, you try to win not because winning is important, but because the act of trying to win gives you a delicious struggle. In striving play, you don’t really care about winning in a lasting way. You temporarily induce in yourself a desire to win, so you can enjoy the process of trying." (C. Thi Nguyen, The Score)
 
